@@ -1,0 +1,11 @@
+node_modules
+.env
+backend/.env
+frontend/node_modules
+backend/node_modules
+artifacts
+cache
+coverage
+backend/storage/certificates
+backend/storage/uploads
+others

@@ -1,0 +1,17 @@
+{
+  "name": "certificate-verification-blockchain",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Educational Certificate Verification System Using Blockchain",
+  "scripts": {
+    "hardhat": "hardhat",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "seed": "hardhat run scripts/seed.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.5"
+  }
+}
